@@ -1,6 +1,13 @@
 import turtle
-turtle.color(blue)
+turtle.color("blue")
 turtle.speed(5)
-turtle.pensize(10)
+turtle.pensize(5)
+
+#negyzet
+i=0
+while i<4:
+    turtle.forward(100)
+    turtle.right(90)
+    i+=1
 
 turtle.done()
