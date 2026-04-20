@@ -10,4 +10,9 @@ while i<4:
     turtle.right(90)
     i+=1
 
+turtle.setheading(60)
+turtle.forward(100)
+turtle.setheading(-60)
+turtle.forward(100)
+
 turtle.done()
